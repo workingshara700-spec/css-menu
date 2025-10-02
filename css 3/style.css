@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    background-color: black;
+    color: rgb(182, 210, 236);
+    text-align: center;
+    text-shadow: 2px 2px 3px rgb(218, 230, 62);
+    padding: 35px;
+    font-family: 'Arial', cursive;
+    font-size: 20px;
+}
+
+
+ul,ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Arial', cursive;
+
+}
+
+/* common css end */
+
+/* navBar Start */
+
+nav {
+   align=center; 
+   padding: 10px 0;
+   border-bottom: 2px solid rgb(99, 6, 6);
+   background-color: rgb(221, 223, 136);
+}
+nav ul li{
+    display: inline-block;
+margin: 0 10px;
+padding: 10px 0;
+}
+nav ul li a{
+    color: rgb(99, 6, 6);
+font-size: 14px;
+font-weight: 600px;
+transition: all 0.4s ease;
+}
+
+nav ul li:hover > a {
+    color: rgb(192, 204, 30);
+}
+
+nav ul li .submenu{
+    position: absolute;
+border: 1px solid #000;   
+ margin-top: 10px
+ opacity: 0;
+ transition: all 0.2s ease;
+    visibility: hidden;
+border-top: 2px solid rgb(0,0,0,0.1);
+}
+nav ul li:hover > .submenu{
+    opacity: 1;
+    visibility: visible;
+    transition: all 0.2s ease;
+    margin-top: 20px;
+
+}
+nav ul li .submenu li{
+    display: block;
+        background-color: rgb(211, 132, 132);
+width: 150px;
+text-align: left;
+transition: all 0.4s ease;
+}
+nav ul li .submenu li .submenu{
+    top: 0;
+    left: 160px;
+}
+nav ul li .submenu li:hover{
+    padding-left: 20px;
+}
+nav ul li .submenu li a{
+   padding: 7px 0;
+    display: block;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+/* navbar end */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
